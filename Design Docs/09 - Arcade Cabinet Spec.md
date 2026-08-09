@@ -1,0 +1,3 @@
+# VECTOR SWARM — Arcade Cabinet Spec
+
+speculative.  The Arcade build of the game will feature a "fast play" single player or cooperative (via LAN) campaign, and "big game hunters" style skirmish maps (also via LAN).  Upon completion of any play session in the arcade, the player will receive a one time code to download the "arcade maps" DLC for free on the PC version.  The cabinet will feature "immersive" elements like RGB lighting, physical controls, a simulated CRT screen (actually an LED but with a bezel and curved plastic), and a rumble pack in the controls that triggers alongside the screen shake effect.
