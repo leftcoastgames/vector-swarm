@@ -1,8 +1,6 @@
 # instructions.md — Agent Rules for vector-swarm
 
-**mode: archive**
-
-class: docs-only
+class: experimental docs-only
 
 gates: tests on, map on, comments on, a11y on, credits on
 
